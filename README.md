@@ -33,7 +33,7 @@ and exploring the world of programming.
 
 ## Current Projects
 
-- Aether — Personal AI Assistant
+- Aether — Personal AI Assistant (Personal-Assistant-V2)
 
 ## More About Me
 https://psotam.github.io/impietrodev/
